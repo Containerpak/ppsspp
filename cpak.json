@@ -4,7 +4,7 @@
   "name": "PPSSPP",
   "description": "Play PSP games on Linux.",
   "version": "1.20.4",
-  "image": "ghcr.io/containerpak/ppsspp@sha256:db4ad68e39c6e5e04c804c71d04dfce8973c73bb556892ccf1dd923036624c73",
+  "image": "ghcr.io/containerpak/ppsspp@sha256:3e831c72536c0060e2b2346e4eadb1d9495d9819526534beb4326a896c7865c3",
   "binaries": [
     "/usr/bin/ppsspp"
   ],
